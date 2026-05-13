@@ -1,0 +1,7 @@
+output/
+Data/postings.csv
+Data/postings_clean.csv
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
